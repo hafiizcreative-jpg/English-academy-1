@@ -1,0 +1,347 @@
+/*==================================
+ English Language Academy
+ Professional Mobile UI
+===================================*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef4ff;
+  color: #222;
+}
+
+/* Header */
+
+header {
+  background: linear-gradient(135deg, #1871FA, #4A90FF);
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px 80px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 12px 30px rgba(24, 113, 250, .25);
+}
+
+.logo {
+  width: 90px;
+  height: 90px;
+  margin: auto;
+  background: #fff;
+  color: #1871FA;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  font-weight: bold;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+}
+
+header h1 {
+  margin-top: 20px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 16px;
+  opacity: .95;
+}
+
+/* Container */
+
+.container {
+  width: 92%;
+  max-width: 430px;
+  margin: -45px auto 40px;
+}
+
+/* Registration Card */
+
+.card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 30px 22px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, .12);
+}
+
+.card h2 {
+  text-align: center;
+  color: #1871FA;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Form */
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+input,
+select {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #d8d8d8;
+  border-radius: 14px;
+  background: #fafafa;
+  font-size: 15px;
+  transition: .3s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1871FA;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(24, 113, 250, .15);
+}/* ===========================
+   Checkbox
+=========================== */
+
+.checkbox{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:20px 0;
+    font-size:14px;
+    color:#555;
+}
+
+.checkbox input{
+    width:18px;
+    height:18px;
+    accent-color:#1871FA;
+}
+
+/* ===========================
+   Register Button
+=========================== */
+
+.btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#1871FA,#4A90FF);
+    color:#fff;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.35s;
+    margin-top:10px;
+    box-shadow:0 10px 25px rgba(24,113,250,.25);
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 30px rgba(24,113,250,.35);
+}
+
+/* ===========================
+   Google Button
+=========================== */
+
+.google-btn{
+    width:100%;
+    height:55px;
+    margin-top:18px;
+    border:1px solid #ddd;
+    border-radius:15px;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.google-btn img{
+    width:22px;
+    height:22px;
+}
+
+.google-btn:hover{
+    background:#f5f7fb;
+    border-color:#1871FA;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    text-align:center;
+    padding:30px 20px;
+    color:#666;
+    font-size:14px;
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+.card{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:480px){
+
+header h1{
+    font-size:26px;
+}
+
+header p{
+    font-size:15px;
+}
+
+.logo{
+    width:80px;
+    height:80px;
+    font-size:30px;
+}
+
+.card{
+    padding:22px 18px;
+}
+
+.card h2{
+    font-size:24px;
+}
+
+input,
+select,
+.btn,
+.google-btn{
+    font-size:15px;
+}
+
+}/* ===========================
+   Professional Finishing
+=========================== */
+
+body {
+  background: linear-gradient(180deg, #eef5ff 0%, #f7f9fc 100%);
+  min-height: 100vh;
+}
+
+/* Decorative background */
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 260px;
+  height: 260px;
+  background: rgba(24, 113, 250, .08);
+  border-radius: 50%;
+  top: -120px;
+  left: -120px;
+  z-index: -1;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 220px;
+  height: 220px;
+  background: rgba(24, 113, 250, .06);
+  border-radius: 50%;
+  right: -90px;
+  bottom: -90px;
+  z-index: -1;
+}
+
+/* Card */
+
+.card {
+  border: 1px solid rgba(24, 113, 250, .08);
+  backdrop-filter: blur(10px);
+}
+
+/* Inputs */
+
+input::placeholder {
+  color: #9aa6b2;
+}
+
+input:hover,
+select:hover {
+  border-color: #7eb0ff;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1871FA;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf3ff;
+}
+
+/* Footer */
+
+footer {
+  margin-top: 25px;
+  border-top: 1px solid #dde7f6;
+}
+
+/* Small screens */
+
+@media (max-width:360px) {
+  
+  header {
+    padding: 40px 15px 70px;
+  }
+  
+  .card {
+    border-radius: 18px;
+  }
+  
+  header h1 {
+    font-size: 22px;
+  }
+  
+  .card h2 {
+    font-size: 22px;
+  }
+  
+}
